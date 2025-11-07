@@ -1,0 +1,79 @@
+.pro{
+    height:300px;
+    
+    background-color:whitesmoke;
+    margin-left:3%;
+    justify-content: center;
+    text-align: center;
+}
+.pro1{
+    height: 200px;
+    width: 280px;
+    background-color:white;
+    margin-left: 2%;
+    transition: transform 0.5s;
+}
+.pro1:hover{
+    transform:scale(1.1);
+    transition: 0.5s;
+}
+.but1{
+    height:40px;
+    width:60px;
+    border-radius: 10px;
+    border:0px;
+    background-color: rgb(92, 191, 218);
+    transition: transform 0.5s;
+    
+}
+.but1:hover{
+    transform: scale(1.1);
+    color: aliceblue;
+}
+.but2:hover{
+    transform: scale(1.1);
+    color: aliceblue;
+}
+.but2{
+    height:40px;
+    width:60px;
+    border-radius: 10px;
+    border:0px;
+    background-color: rgb(92, 191, 218);
+    transition: transform 0.5s;
+    margin-left: 10%;
+
+}
+.pro2{
+    height: 200px;
+    width: 280px;
+    background-color:white;
+    margin-left:34%;
+    margin-top: -220px;
+    transition: transform 0.5s;
+
+
+}
+.pro2:hover{
+    transform:scale(1.1);
+}
+.pro3{
+    height: 200px;
+    width: 280px;
+    background-color:white;
+    margin-left:100px;
+    margin-top: -220px;
+    transition: transform 0.5s;
+    margin-left:65%;
+
+}
+.pro3:hover{
+    transform:scale(1.1);
+}
+.last{
+    height: 40px;
+    background-color: lightgray;
+    text-align: center;
+    padding:35px;
+    margin-top: 25px;
+}

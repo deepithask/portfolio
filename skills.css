@@ -1,0 +1,115 @@
+.skills{
+    justify-content: center;
+    height: 300px;
+    width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 200px;
+}
+
+
+.btn1{
+    height: 50px;
+    width: 100px;
+    border:0px;
+    background-color: rgb(92, 191, 218);
+    border-radius: 15px;
+    margin-left:60px;
+    transition: transform 0.5s;
+}
+.btn1:hover{
+    transform:scale(1.1);
+    color: whitesmoke;
+}
+.btn2{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(92, 191, 218);
+    border-radius: 15px;
+    border:0px;
+    margin-left:30px;
+    transition: transform 0.5s;
+}
+.btn2:hover{
+    transform:scale(1.1);
+    color: whitesmoke;
+}
+.btn3{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(92, 191, 218);
+    border-radius: 15px;
+    border:0px;
+    transition: transform 0.5s;
+     margin-left:30px;
+}
+.btn3:hover{
+    transform:scale(1.1);
+    color: whitesmoke;
+}
+.btn4{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(92, 191, 218);
+    border-radius: 15px;
+    transition: transform 0.5s;
+    border:0px;
+    margin-left:30px;
+}
+.btn4:hover{
+    transform:scale(1.1);
+    color: whitesmoke;
+}
+.btn5{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(92, 191, 218);
+    border-radius: 15px;
+    transition: transform 0.5s;
+    border:0px;
+    margin-top:60px;
+    margin-left:60px;
+}
+.btn5:hover{
+    transform:scale(1.1);
+     color: whitesmoke;
+}
+.btn6{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(92, 191, 218);
+    border-radius: 15px;
+    transition: transform 0.5s;
+    margin-left:30px;
+    border:0px;
+}
+.btn6:hover{
+    transform:scale(1.1);
+     color: whitesmoke;
+}
+.btn7{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(92, 191, 218);
+    border-radius: 15px;
+    transition: transform 0.5s;
+    margin-left: 30px;;
+    border:0px;
+}
+.btn7:hover{
+    transform:scale(1.1);
+     color: whitesmoke;
+}
+.btn8{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(92, 191, 218);
+    border-radius: 15px;
+    transition: transform 0.5s;
+    margin-left: 30px;
+    border:0px;
+}
+.btn8:hover{
+    transform:scale(1.1);
+    color: whitesmoke;
+}

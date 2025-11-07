@@ -1,0 +1,47 @@
+.cont{
+    margin-left:5%;
+    margin-top: 5%;
+    text-align: center;
+    border-radius: 10px;
+}
+.mail{
+    border-radius: 10px;
+    height: 35px;
+    width: 250px;
+    margin-left:50px;
+    background-color: rgb(92, 191, 218);
+    transition: transform 0.5s;
+    border: 0px;
+}
+.mail:hover{
+    transform:scale(1.1);
+    color: whitesmoke;
+
+}
+.link{
+    border-radius: 10px;
+    height: 35px;
+    width: 250px;
+    margin-left: 55px;
+    background-color: rgb(92, 191, 218);
+    border:0px;
+    
+}
+.link:hover{
+    transform:scale(1.1);
+    color: whitesmoke;
+}
+.git{
+    border-radius: 10px;
+    height: 35px;
+    width: 250px;
+    margin-top:25px;
+    margin-left: 80px;
+    background-color: rgb(92, 191, 218);
+    border: 0px;
+}
+.git:hover{
+    transform:scale(1.1);
+    color: whitesmoke;
+}
+
